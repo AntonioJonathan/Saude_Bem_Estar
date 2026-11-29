@@ -1,0 +1,1 @@
+"""Módulo de Integração Profissional: Agendamento e Notificações (RF04)."""
